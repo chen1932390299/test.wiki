@@ -1,50 +1,50 @@
 # About cluster deploy for fate and fast run it :**
-cd /data/projects/fate
-sh services.sh all stop
-sudo ps -ef|grep java | awk '{print $2}'|sudo xargs kill -9
-sudo ps -ef|grep python |awk '{print $2}'|sudo xargs kill -9
-sudo ps -ef|grep process |awk '{print $2}'|sudo xargs kill -9
-sudo ps -ef|grep redis |awk '{print $2}'|sudo xargs kill -9
-sudo ps -ef|grep storage-serv |awk '{print $2}'|sudo xargs kill -9
-sudo ps -ef|grep mysqld |awk '{print $2}'|sudo xargs kill -9
+1. cd /data/projects/fate
+1. sh services.sh all stop
+1. sudo ps -ef|grep java | awk '{print }'|sudo xargs kill -9
+1. sudo ps -ef|grep python |awk '{print }'|sudo xargs kill -9
+1. sudo ps -ef|grep process |awk '{print }'|sudo xargs kill -9
+1. sudo ps -ef|grep redis |awk '{print }'|sudo xargs kill -9
+1. sudo ps -ef|grep storage-serv |awk '{print }'|sudo xargs kill -9
+1. sudo ps -ef|grep mysqld |awk '{print }'|sudo xargs kill -9
 
 # clean stop eggroll and clear remained egg's processor  in case 
-cd   /data/projects/fate/eggroll
-sh services.sh all stop 
-ps -ef |grep processor
-ps -ef |grep processor |awk '{print $2}'|xargs kill -9
+1. cd   /data/projects/fate/eggroll
+1. sh services.sh all stop 
+1. ps -ef |grep processor
+1. ps -ef |grep processor |awk '{print }'|xargs kill -9
 
 Now,while deploy clueter success ,to show status of all service like:fate_flow ,eggroll,proxy,fateboard,faderation etc.
-cd /data/projects/fate
-sh services.sh all start 
-sh services.sh all status 
+1. cd /data/projects/fate
+1. sh services.sh all start 
+1. sh services.sh all status 
 
 how to fast run first demo :
  
-first, login host party upload host data_set 👍:
-sudo su - app && source /data/projects/fate/init_env.sh
-cd /data/projects/fate/python/fate_flow 
-vi examples/upload_host.json,change "work_mode":1, "party_id": 10000,then execute command to uplaod host party data_set :
-python fate_flow_client.py -f upload -c examples/upload_host.json 
+1. first, login host party upload host data_set 👍:
+1. sudo su - app && source /data/projects/fate/init_env.sh
+1. cd /data/projects/fate/python/fate_flow 
+1. vi examples/upload_host.json,change "work_mode":1, "party_id": 10000,then execute command to uplaod host party data_set :
+1. python fate_flow_client.py -f upload -c examples/upload_host.json 
 
-secondly, you need login guest party 👍: ssh guest_ip  
-sudo su - app && source /data/projects/fate/init_env.sh
-cd /data/projects/fate/python/fate_flow 
-vi examples/upload_guest.json,change "work_mode":1, "party_id": 9999,then execute command to uplaod guest party data_set :
-python fate_flow_client.py -f upload -c examples/upload_guest.json 
-finnaly submit_job like following:
-python fate_flow_client.py -f submit_job -d  examples/test_heterolr_job_dsl.json -c examples/test_heterolr_job_config.json
+1. secondly, you need login guest party 👍: ssh guest_ip  
+1. sudo su - app && source /data/projects/fate/init_env.sh
+1. cd /data/projects/fate/python/fate_flow 
+1. vi examples/upload_guest.json,change "work_mode":1, "party_id": 9999,then execute command to uplaod guest party data_set :
+1. python fate_flow_client.py -f upload -c examples/upload_guest.json 
+1. finnaly submit_job like following:
+1. python fate_flow_client.py -f submit_job -d  examples/test_heterolr_job_dsl.json -c examples/test_heterolr_job_config.json
 
 **==============================================**
 # About docker stanalone deploy 👍 
-cd /data/projects/fate
-sh services.sh all stop
-sudo ps -ef|grep java | awk '{print $2}'|sudo xargs kill -9
-sudo ps -ef|grep python |awk '{print $2}'|sudo xargs kill -9
-sudo ps -ef|grep process |awk '{print $2}'|sudo xargs kill -9
-sudo ps -ef|grep redis |awk '{print $2}'|sudo xargs kill -9
-sudo ps -ef|grep storage-serv |awk '{print $2}'|sudo xargs kill -9
-sudo ps -ef|grep mysqld |awk '{print $2}'|sudo xargs kill -9
+1. cd /data/projects/fate
+1. sh services.sh all stop
+1. sudo ps -ef|grep java | awk '{print }'|sudo xargs kill -9
+1. sudo ps -ef|grep python |awk '{print }'|sudo xargs kill -9
+1. sudo ps -ef|grep process |awk '{print }'|sudo xargs kill -9
+1. sudo ps -ef|grep redis |awk '{print }'|sudo xargs kill -9
+1. sudo ps -ef|grep storage-serv |awk '{print }'|sudo xargs kill -9
+1. sudo ps -ef|grep mysqld |awk '{print }'|sudo xargs kill -9
 检查docker在 本机是否安装
 [root@hostuser1 standalone-deploy]# which docker
 docker  启动：
@@ -78,8 +78,8 @@ docker rmi $(docker images -q)
 对于有tag的镜像采用  docker  rm   repoitory名字或者imageid 进行删除1镜像,如：
 docker rm  maven:3.6-jdk-8
 
-* the end: if your server of linux has not docker installed you can found answer in these blogs : **
-* centos install docker💯  
+# in the end,if your server of linux has not docker installed you can found answer in these blogs : 
+centos install docker💯  
 https://www.cnblogs.com/SunshineKimi/p/11719131.html
-* Ubuntu install docker**:
+Ubuntu install docker**:
 https://www.cnblogs.com/SunshineKimi/p/12290916.html
