@@ -80,6 +80,6 @@ docker rm  maven:3.6-jdk-8
 
 # in the end,if your server of linux has not docker installed you can found answer in these blogs : 
 centos install docker💯  
-https://www.cnblogs.com/SunshineKimi/p/11719131.html
-Ubuntu install docker**:
-https://www.cnblogs.com/SunshineKimi/p/12290916.html
+1. https://www.cnblogs.com/SunshineKimi/p/11719131.html
+1. Ubuntu install docker**:
+1. https://www.cnblogs.com/SunshineKimi/p/12290916.html
