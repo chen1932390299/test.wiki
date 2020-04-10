@@ -1,4 +1,4 @@
-**# About cluster deploy for fate and fast run it :**
+# About cluster deploy for fate and fast run it :**
 cd /data/projects/fate
 sh services.sh all stop
 sudo ps -ef|grep java | awk '{print $2}'|sudo xargs kill -9
@@ -36,7 +36,7 @@ finnaly submit_job like following:
 python fate_flow_client.py -f submit_job -d  examples/test_heterolr_job_dsl.json -c examples/test_heterolr_job_config.json
 
 **==============================================**
-**# About docker stanalone deploy 👍 **
+# About docker stanalone deploy 👍 
 cd /data/projects/fate
 sh services.sh all stop
 sudo ps -ef|grep java | awk '{print $2}'|sudo xargs kill -9
@@ -78,8 +78,8 @@ docker rmi $(docker images -q)
 对于有tag的镜像采用  docker  rm   repoitory名字或者imageid 进行删除1镜像,如：
 docker rm  maven:3.6-jdk-8
 
-**the end: if your server of linux has not docker installed you can found answer in these blogs : **
-**centos install docker** 💯  
+* the end: if your server of linux has not docker installed you can found answer in these blogs : **
+* centos install docker💯  
 https://www.cnblogs.com/SunshineKimi/p/11719131.html
-**Ubuntu install docker**:
+* Ubuntu install docker**:
 https://www.cnblogs.com/SunshineKimi/p/12290916.html
