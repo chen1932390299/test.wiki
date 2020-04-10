@@ -1,23 +1,23 @@
 # About cluster deploy for fate and fast run it :**
-1. cd /data/projects/fate
-1. sh services.sh all stop
-1. sudo ps -ef|grep java | awk '{print }'|sudo xargs kill -9
-1. sudo ps -ef|grep python |awk '{print }'|sudo xargs kill -9
-1. sudo ps -ef|grep process |awk '{print }'|sudo xargs kill -9
-1. sudo ps -ef|grep redis |awk '{print }'|sudo xargs kill -9
-1. sudo ps -ef|grep storage-serv |awk '{print }'|sudo xargs kill -9
-1. sudo ps -ef|grep mysqld |awk '{print }'|sudo xargs kill -9
+= cd /data/projects/fate
+ sh services.sh all stop
+ sudo ps -ef|grep java | awk '{print }'|sudo xargs kill -9
+ sudo ps -ef|grep python |awk '{print }'|sudo xargs kill -9
+ sudo ps -ef|grep process |awk '{print }'|sudo xargs kill -9
+ sudo ps -ef|grep redis |awk '{print }'|sudo xargs kill -9
+ sudo ps -ef|grep storage-serv |awk '{print }'|sudo xargs kill -9
+ sudo ps -ef|grep mysqld |awk '{print }'|sudo xargs kill -9=
 
 # clean stop eggroll and clear remained egg's processor  in case 
-1. cd   /data/projects/fate/eggroll
-1. sh services.sh all stop 
-1. ps -ef |grep processor
-1. ps -ef |grep processor |awk '{print }'|xargs kill -9
+=cd   /data/projects/fate/eggroll
+sh services.sh all stop 
+ps -ef |grep processor
+ps -ef |grep processor |awk '{print }'|xargs kill -9=
 
 Now,while deploy clueter success ,to show status of all service like:fate_flow ,eggroll,proxy,fateboard,faderation etc.
-1. cd /data/projects/fate
-1. sh services.sh all start 
-1. sh services.sh all status 
+=cd /data/projects/fate
+sh services.sh all start 
+sh services.sh all status =
 
 how to fast run first demo :
  
@@ -37,14 +37,14 @@ how to fast run first demo :
 
 **==============================================**
 # About docker stanalone deploy 👍 
-1. cd /data/projects/fate
-1. sh services.sh all stop
-1. sudo ps -ef|grep java | awk '{print }'|sudo xargs kill -9
-1. sudo ps -ef|grep python |awk '{print }'|sudo xargs kill -9
-1. sudo ps -ef|grep process |awk '{print }'|sudo xargs kill -9
-1. sudo ps -ef|grep redis |awk '{print }'|sudo xargs kill -9
-1. sudo ps -ef|grep storage-serv |awk '{print }'|sudo xargs kill -9
-1. sudo ps -ef|grep mysqld |awk '{print }'|sudo xargs kill -9
+=cd /data/projects/fate
+sh services.sh all stop
+sudo ps -ef|grep java | awk '{print }'|sudo xargs kill -9
+sudo ps -ef|grep python |awk '{print }'|sudo xargs kill -9
+sudo ps -ef|grep process |awk '{print }'|sudo xargs kill -9
+sudo ps -ef|grep redis |awk '{print }'|sudo xargs kill -9
+sudo ps -ef|grep storage-serv |awk '{print }'|sudo xargs kill -9
+sudo ps -ef|grep mysqld |awk '{print }'|sudo xargs kill -9=
 检查docker在 本机是否安装
 [root@hostuser1 standalone-deploy]# which docker
 docker  启动：
