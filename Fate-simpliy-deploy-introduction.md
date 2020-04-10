@@ -116,8 +116,8 @@ in the end,if your server of linux has not docker installed you can found answer
 
 centos install docker💯
 
-[https://www.cnblogs.com/SunshineKimi/p/11719131.html][https://www.cnblogs.com/SunshineKimi/p/11719131.html]
+[小哥哥，小姐姐们点我](https://www.cnblogs.com/SunshineKimi/p/11719131.html)
 
 Ubuntu install docker:
 
-[https://www.cnblogs.com/SunshineKimi/p/12290916.html][https://www.cnblogs.com/SunshineKimi/p/12290916.html]
+[来点我呀](https://www.cnblogs.com/SunshineKimi/p/12290916.html)
