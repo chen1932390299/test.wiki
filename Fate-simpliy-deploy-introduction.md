@@ -1,7 +1,9 @@
 About cluster deploy for fate and fast run it :**
 
 cd /data/projects/fate
+
 sh services.sh all stop
+
 sudo ps -ef|grep java | awk '{print $2}'|sudo xargs kill -9
 
 sudo ps -ef|grep python |awk '{print $2}'|sudo xargs kill -9
