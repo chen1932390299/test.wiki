@@ -1,12 +1,12 @@
 # About cluster deploy for fate and fast run it :**
 = cd /data/projects/fate
- sh services.sh all stop
- sudo ps -ef|grep java | awk '{print }'|sudo xargs kill -9
- sudo ps -ef|grep python |awk '{print }'|sudo xargs kill -9
- sudo ps -ef|grep process |awk '{print }'|sudo xargs kill -9
- sudo ps -ef|grep redis |awk '{print }'|sudo xargs kill -9
- sudo ps -ef|grep storage-serv |awk '{print }'|sudo xargs kill -9
- sudo ps -ef|grep mysqld |awk '{print }'|sudo xargs kill -9=
+ sh services.sh all stop\n
+ sudo ps -ef|grep java | awk '{print }'|sudo xargs kill -9\n
+ sudo ps -ef|grep python |awk '{print }'|sudo xargs kill -9\n
+ sudo ps -ef|grep process |awk '{print }'|sudo xargs kill -9\n
+ sudo ps -ef|grep redis |awk '{print }'|sudo xargs kill -9\n
+ sudo ps -ef|grep storage-serv |awk '{print }'|sudo xargs kill -9\n
+ sudo ps -ef|grep mysqld |awk '{print }'|sudo xargs kill -9\n=
 
 # clean stop eggroll and clear remained egg's processor  in case 
 =cd   /data/projects/fate/eggroll
